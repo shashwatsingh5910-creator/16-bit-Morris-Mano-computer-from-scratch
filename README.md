@@ -1,5 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a93da879-dcb6-439d-8bcb-8425b874ecb6" /># 16-bit-Morris-Mano-computer-from-scratch
-A 16-bit Morris Mano Basic Computer built from logic gates upward in Logisim, featuring custom RAM, CPU registers, ALU, instruction decoding, hardwired control logic, I/O, and Booth multiplication.
+ 16-bit Morris Mano Basic Computer built from logic gates upward in Logisim, featuring custom RAM, CPU registers, ALU, instruction decoding, hardwired control logic, I/O, and Booth multiplication.
 
 ## Features
 
