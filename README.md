@@ -5,8 +5,8 @@
 - Full Mano Basic Computer organization: AC, IR, DR, TR (16-bit), PC and AR (12-bit), INPR and OUTR (8-bit)
 - Status flip-flops: I, S, R, FGI, FGO, IEN
 - Hardwired control unit with a sequence counter (T0–T6)
-- Memory-reference, register-reference and I/O instructions
-- Interrupt support: interrupt cycle (`R T0`–`R T2`), IEN and R flip-flops, ION/IOF
+- Complete Mano instruction set: all 25 instructions implemented and tested (7 memory-reference, 12 register-reference, 6 input/output)
+- Working interrupt cycle (IEN and R flip-flops, ION/IOF, cycle on R T0–R T2), tested
 - 16-bit ALU built from 16 one-bit slices
 - 80 words of 16-bit RAM (five 16-word banks) built from flip-flop memory cells
 - Program ROM built from decoders and OR gates
@@ -74,10 +74,6 @@ Booth's algorithm runs as a stored program from ROM, using a 16-iteration loop.
 <img width="1920" height="1080" alt="Screenshot From 2026-12-03 11-28-37" src="https://github.com/user-attachments/assets/b62bae2e-7ad3-466b-951b-72351d348827" />
 
 <img width="9761" height="8927" alt="SIM" src="https://github.com/user-attachments/assets/30aee308-e151-46a6-8f4a-d41d62320d72" />
-
-<img width="1599" height="899" alt="WhatsApp Image 2026-06-27 at 10 46 08 PM" src="https://github.com/user-attachments/assets/aa2127f6-0378-49cf-94f8-7425db1f49bb" />
-
-
 
 
 ## What I learned
